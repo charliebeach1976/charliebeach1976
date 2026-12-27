@@ -1,4 +1,4 @@
-# Charliebeach1976
+# charliebeach1976
 # Charlie Beach
 Engineer in Seattle building tools for disabled people and safer crypto.
 - Wallet-Recovery: lessons + tools after a wallet drain
